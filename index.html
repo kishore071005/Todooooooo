@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My To-Do List</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <div class="header">
+    <h2>My To-Do List</h2>
+    <button id="theme-toggle">🌙</button>
+  </div>
+
+  <input type="text" id="task-input" placeholder="New task">
+  <button id="add-btn">Add Task</button>
+
+  <p id="task-count">0 tasks remaining</p>
+
+  <ul id="task-list"></ul>
+
+  <button class="logout" onclick="logout()">Logout</button>
+</div>
+
+<script src="auth.js"></script>
+<script src="todo.js"></script>
+</body>
+</html>
